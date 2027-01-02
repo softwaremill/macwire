@@ -83,7 +83,7 @@ val akkaActor = ("com.typesafe.akka" %% "akka-actor" % "2.6.21").platform(Platfo
 val pekkoActor = ("org.apache.pekko" %% "pekko-actor" % "1.7.1").platform(Platform.jvm)
 val javaxInject = "javax.inject" % "javax.inject" % "1"
 val cats = ("org.typelevel" %% "cats-core" % "2.13.0").platform(Platform.jvm)
-val catsEffect = ("org.typelevel" %% "cats-effect" % "3.7.1").platform(Platform.jvm)
+val catsEffect = ("org.typelevel" %% "cats-effect" % "3.7.2").platform(Platform.jvm)
 
 lazy val root = rootProject
   .settings(name := "macwire", publishArtifact := false)
